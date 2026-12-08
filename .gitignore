@@ -1,0 +1,30 @@
+.vscode/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+ECHO is off.
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+ECHO is off.
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+.mypy_cache/
+ECHO is off.
+# Jupyter
+.ipynb_checkpoints/
+ECHO is off.
+# Editor / OS
+.DS_Store
+.idea/
+ECHO is off.
+# Env files
+.env
+.env.*
